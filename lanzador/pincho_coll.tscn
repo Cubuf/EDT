@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://xfeke0u6plms"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tq5qt"]
+size = Vector2(16, 4)
+
+[node name="Area2D" type="Area2D" unique_id=398060889 groups=["pincho"]]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1995065967]
+position = Vector2(0, 6)
+shape = SubResource("RectangleShape2D_tq5qt")
+debug_color = Color(0.96402365, 0, 0.49810034, 0.41960785)

@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://dkd2ftjrbydgy"]
+
+[ext_resource type="Script" uid="uid://cx1oudijtiyp8" path="res://lanzador/lanzador.gd" id="1_33h5s"]
+[ext_resource type="Script" uid="uid://bqqexhnaevnvr" path="res://lanzador/pausa.gd" id="2_0fvcf"]
+[ext_resource type="Script" uid="uid://c868nqg0f4tsc" path="res://lanzador/camera_2d.gd" id="2_epw3q"]
+
+[node name="Node2D" type="Node2D" unique_id=865554310]
+script = ExtResource("1_33h5s")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1238594619]
+z_index = -10
+offset_left = -50277.0
+offset_top = -35575.0
+offset_right = 45914.0
+offset_bottom = 33876.0
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=801299718]
+process_mode = 3
+visible = false
+script = ExtResource("2_0fvcf")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer" unique_id=1670332980]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -165.0
+offset_right = 20.0
+offset_bottom = 189.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="continuar" type="Button" parent="CanvasLayer/VBoxContainer" unique_id=82103486]
+layout_mode = 2
+text = "Continuar"
+
+[node name="Reiniciar" type="Button" parent="CanvasLayer/VBoxContainer" unique_id=1550906376]
+layout_mode = 2
+text = "Reiniciar"
+
+[node name="menu" type="Button" parent="CanvasLayer/VBoxContainer" unique_id=2049397013]
+layout_mode = 2
+text = "Menu"
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=979284]
+script = ExtResource("2_epw3q")
+
+[connection signal="pressed" from="CanvasLayer/VBoxContainer/continuar" to="CanvasLayer" method="_on_continuar_pressed"]
+[connection signal="pressed" from="CanvasLayer/VBoxContainer/Reiniciar" to="CanvasLayer" method="_on_reiniciar_pressed"]
+[connection signal="pressed" from="CanvasLayer/VBoxContainer/menu" to="CanvasLayer" method="_on_menu_pressed"]

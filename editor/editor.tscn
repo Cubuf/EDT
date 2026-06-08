@@ -1,0 +1,355 @@
+[gd_scene format=3 uid="uid://dhr31y0helks3"]
+
+[ext_resource type="Script" uid="uid://bp57fgkcqp6hl" path="res://editor/editor.gd" id="1_fjngd"]
+[ext_resource type="Texture2D" uid="uid://ck0ve5pdkn4cy" path="res://Texturas/tileset/tileset.png" id="1_ycap1"]
+[ext_resource type="PackedScene" uid="uid://dl1arexecve8k" path="res://editor/tile_map_layer.tscn" id="2_er7c6"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_er7c6"]
+texture = ExtResource("1_ycap1")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:0/0 = 0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:1/0 = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:1/0 = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:2/0 = 0
+0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -4.405034, -8, -4.405034)
+1:2/0 = 0
+1:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -4.405034, -8, -4.405034)
+2:2/0 = 0
+2:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -4.405034, -8, -4.405034)
+2:1/0 = 0
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:2/0 = 0
+3:1/0 = 0
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, 5.485691, 8, 5.485691, 8, 8, -8, 8)
+3:0/0 = 0
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:0/size_in_atlas = Vector2i(2, 1)
+4:0/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_j82do"]
+physics_layer_0/collision_layer = 3
+physics_layer_0/collision_mask = 3
+sources/0 = SubResource("TileSetAtlasSource_er7c6")
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_fjngd"]
+load_path = "res://.godot/imported/tileset.png-6730794c0e2a2bae5bc96e4540fb0b7c.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j82do"]
+atlas = SubResource("CompressedTexture2D_fjngd")
+region = Rect2(0, 0, 16, 17)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6hpnh"]
+atlas = ExtResource("1_ycap1")
+region = Rect2(16, 1, 16, 15)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aws7q"]
+atlas = ExtResource("1_ycap1")
+region = Rect2(32, 1, 16, 15)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_er7c6"]
+load_path = "res://.godot/imported/tileset.png-6730794c0e2a2bae5bc96e4540fb0b7c.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6j37k"]
+atlas = SubResource("CompressedTexture2D_er7c6")
+region = Rect2(0, 16, 16, 16)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_j82do"]
+load_path = "res://.godot/imported/tileset.png-6730794c0e2a2bae5bc96e4540fb0b7c.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_swf4p"]
+atlas = SubResource("CompressedTexture2D_j82do")
+region = Rect2(16, 16, 16, 16)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_aws7q"]
+load_path = "res://.godot/imported/tileset.png-6730794c0e2a2bae5bc96e4540fb0b7c.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3meo8"]
+atlas = SubResource("CompressedTexture2D_aws7q")
+region = Rect2(32, 16, 16, 16)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_6j37k"]
+load_path = "res://.godot/imported/tileset.png-6730794c0e2a2bae5bc96e4540fb0b7c.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yyul4"]
+atlas = SubResource("CompressedTexture2D_6j37k")
+region = Rect2(3, 32, 13, 3)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_loxr8"]
+load_path = "res://.godot/imported/tileset.png-6730794c0e2a2bae5bc96e4540fb0b7c.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dblv8"]
+atlas = SubResource("CompressedTexture2D_loxr8")
+region = Rect2(16, 32, 16, 5)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_wux1q"]
+load_path = "res://.godot/imported/tileset.png-6730794c0e2a2bae5bc96e4540fb0b7c.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_anuej"]
+atlas = SubResource("CompressedTexture2D_wux1q")
+region = Rect2(32, 32, 13, 3)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_6hpnh"]
+load_path = "res://.godot/imported/tileset.png-6730794c0e2a2bae5bc96e4540fb0b7c.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_loxr8"]
+atlas = SubResource("CompressedTexture2D_6hpnh")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_swf4p"]
+load_path = "res://.godot/imported/tileset.png-6730794c0e2a2bae5bc96e4540fb0b7c.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wux1q"]
+atlas = SubResource("CompressedTexture2D_swf4p")
+region = Rect2(48, 20, 16, 12)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_er7c6"]
+atlas = ExtResource("1_ycap1")
+region = Rect2(69, 2, 24, 10)
+
+[node name="creacion" type="Control" unique_id=1413911241]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_fjngd")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=975670612]
+z_index = -10
+layout_mode = 0
+offset_left = -50277.0
+offset_top = -35575.0
+offset_right = 45914.0
+offset_bottom = 33876.0
+
+[node name="TileMapLayer" parent="." unique_id=1698873483 groups=["mapa"] instance=ExtResource("2_er7c6")]
+z_index = -1
+position = Vector2(200, 50.000004)
+tile_set = SubResource("TileSet_j82do")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=675892144]
+
+[node name="color" type="Control" parent="CanvasLayer" unique_id=2084470569]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ColorPicker" type="ColorPicker" parent="CanvasLayer/color" unique_id=157436327]
+visible = false
+layout_mode = 0
+offset_left = 351.0
+offset_top = 51.0
+offset_right = 649.0
+offset_bottom = 658.0
+color = Color(1.1551381e-06, 0.72822297, 0.82967484, 1)
+
+[node name="Control" type="Control" parent="CanvasLayer" unique_id=1228420046]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer/Control" unique_id=1681893528]
+layout_mode = 0
+offset_left = -61.0
+offset_right = 1169.0
+offset_bottom = 50.0
+color = Color(0, 0.14901961, 0, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="CanvasLayer/Control" unique_id=1601740228]
+layout_mode = 0
+offset_right = 200.0
+offset_bottom = 767.0
+color = Color(0, 0.14901961, 0, 1)
+
+[node name="(anadir)" type="Control" parent="CanvasLayer" unique_id=1150949897]
+z_index = 1
+layout_mode = 3
+anchors_preset = 0
+offset_left = 3.0
+offset_top = 58.0
+offset_right = 185.0
+offset_bottom = 642.0
+
+[node name="ScrollContainer" type="ScrollContainer" parent="CanvasLayer/(anadir)" unique_id=513667684]
+layout_mode = 0
+offset_top = -4.0
+offset_right = 194.0
+offset_bottom = 585.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/(anadir)/ScrollContainer" unique_id=1566632177]
+layout_mode = 2
+
+[node name="pasto1" type="Button" parent="CanvasLayer/(anadir)/ScrollContainer/VBoxContainer" unique_id=1078685345]
+clip_contents = true
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "Pasto 1"
+icon = SubResource("AtlasTexture_j82do")
+expand_icon = true
+
+[node name="pasto2" type="Button" parent="CanvasLayer/(anadir)/ScrollContainer/VBoxContainer" unique_id=2086983016]
+clip_contents = true
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "Pasto 2"
+icon = SubResource("AtlasTexture_6hpnh")
+expand_icon = true
+
+[node name="pasto3" type="Button" parent="CanvasLayer/(anadir)/ScrollContainer/VBoxContainer" unique_id=1553853099]
+clip_contents = true
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "Pasto 3"
+icon = SubResource("AtlasTexture_aws7q")
+expand_icon = true
+
+[node name="pasto4" type="Button" parent="CanvasLayer/(anadir)/ScrollContainer/VBoxContainer" unique_id=682129956]
+clip_contents = true
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "Pasto 3"
+icon = SubResource("AtlasTexture_6j37k")
+expand_icon = true
+
+[node name="pasto5" type="Button" parent="CanvasLayer/(anadir)/ScrollContainer/VBoxContainer" unique_id=218433424]
+clip_contents = true
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "Pasto 3"
+icon = SubResource("AtlasTexture_swf4p")
+expand_icon = true
+
+[node name="pasto6" type="Button" parent="CanvasLayer/(anadir)/ScrollContainer/VBoxContainer" unique_id=875476339]
+clip_contents = true
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "Pasto 3"
+icon = SubResource("AtlasTexture_3meo8")
+expand_icon = true
+
+[node name="pasto7" type="Button" parent="CanvasLayer/(anadir)/ScrollContainer/VBoxContainer" unique_id=67659420]
+clip_contents = true
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "Pasto 3"
+icon = SubResource("AtlasTexture_yyul4")
+expand_icon = true
+
+[node name="pasto8" type="Button" parent="CanvasLayer/(anadir)/ScrollContainer/VBoxContainer" unique_id=1120810638]
+clip_contents = true
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "Pasto 3"
+icon = SubResource("AtlasTexture_dblv8")
+expand_icon = true
+
+[node name="pasto9" type="Button" parent="CanvasLayer/(anadir)/ScrollContainer/VBoxContainer" unique_id=496264993]
+clip_contents = true
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "Pasto 3"
+icon = SubResource("AtlasTexture_anuej")
+expand_icon = true
+
+[node name="roca" type="Button" parent="CanvasLayer/(anadir)/ScrollContainer/VBoxContainer" unique_id=1574085105]
+clip_contents = true
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "Roca"
+icon = SubResource("AtlasTexture_loxr8")
+expand_icon = true
+
+[node name="pinchos" type="Button" parent="CanvasLayer/(anadir)/ScrollContainer/VBoxContainer" unique_id=1634510760]
+clip_contents = true
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "Pinchos"
+icon = SubResource("AtlasTexture_wux1q")
+expand_icon = true
+
+[node name="pepo" type="Button" parent="CanvasLayer/(anadir)/ScrollContainer/VBoxContainer" unique_id=1860464340]
+clip_contents = true
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "Pepo"
+icon = SubResource("AtlasTexture_er7c6")
+expand_icon = true
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer" unique_id=2069398363]
+z_index = 1
+offset_right = 1152.0
+offset_bottom = 47.0
+
+[node name="pintar" type="Button" parent="CanvasLayer/HBoxContainer" unique_id=2019853097]
+layout_mode = 2
+text = "Pintar"
+
+[node name="borrar" type="Button" parent="CanvasLayer/HBoxContainer" unique_id=58586674]
+layout_mode = 2
+text = "Borrar"
+
+[node name="no_hacer_nada" type="Button" parent="CanvasLayer/HBoxContainer" unique_id=1207876245]
+layout_mode = 2
+text = "No hacer nada"
+
+[node name="+jugador" type="Button" parent="CanvasLayer/HBoxContainer" unique_id=152927080]
+layout_mode = 2
+text = "Añadir Jugador"
+
+[node name="color" type="Button" parent="CanvasLayer/HBoxContainer" unique_id=564954232]
+layout_mode = 2
+text = "Color de fondo"
+
+[node name="guardar" type="Button" parent="CanvasLayer/HBoxContainer" unique_id=329770167]
+layout_mode = 2
+text = "Guardar"
+
+[node name="cargar" type="Button" parent="CanvasLayer/HBoxContainer" unique_id=364672772]
+layout_mode = 2
+text = "Cargar"
+
+[node name="menu" type="Button" parent="CanvasLayer/HBoxContainer" unique_id=1591331762]
+layout_mode = 2
+text = "Cerrar"
+
+[node name="FileDialog" type="FileDialog" parent="CanvasLayer/HBoxContainer" unique_id=1778446059]
+oversampling_override = 1.0
+title = "Open a File"
+position = Vector2i(0, 36)
+ok_button_text = "Abrir"
+cancel_button_text = "Cancelar"
+file_mode = 0
+access = 2
+
+[node name="Node2D" type="Node2D" parent="." unique_id=1895438638]
+
+[connection signal="pressed" from="CanvasLayer/(anadir)/ScrollContainer/VBoxContainer/pasto1" to="." method="_on_pasto_1_pressed"]
+[connection signal="pressed" from="CanvasLayer/(anadir)/ScrollContainer/VBoxContainer/pasto2" to="." method="_on_pasto_2_pressed"]
+[connection signal="pressed" from="CanvasLayer/(anadir)/ScrollContainer/VBoxContainer/pasto3" to="." method="_on_pasto_3_pressed"]
+[connection signal="pressed" from="CanvasLayer/(anadir)/ScrollContainer/VBoxContainer/pasto4" to="." method="_on_pasto_4_pressed"]
+[connection signal="pressed" from="CanvasLayer/(anadir)/ScrollContainer/VBoxContainer/pasto5" to="." method="_on_pasto_5_pressed"]
+[connection signal="pressed" from="CanvasLayer/(anadir)/ScrollContainer/VBoxContainer/pasto6" to="." method="_on_pasto_6_pressed"]
+[connection signal="pressed" from="CanvasLayer/(anadir)/ScrollContainer/VBoxContainer/pasto7" to="." method="_on_pasto_7_pressed"]
+[connection signal="pressed" from="CanvasLayer/(anadir)/ScrollContainer/VBoxContainer/pasto8" to="." method="_on_pasto_8_pressed"]
+[connection signal="pressed" from="CanvasLayer/(anadir)/ScrollContainer/VBoxContainer/pasto9" to="." method="_on_pasto_9_pressed"]
+[connection signal="pressed" from="CanvasLayer/(anadir)/ScrollContainer/VBoxContainer/roca" to="." method="_on_roca_pressed"]
+[connection signal="pressed" from="CanvasLayer/(anadir)/ScrollContainer/VBoxContainer/pinchos" to="." method="_on_pinchos_pressed"]
+[connection signal="pressed" from="CanvasLayer/(anadir)/ScrollContainer/VBoxContainer/pepo" to="." method="_on_pepo_pressed"]
+[connection signal="pressed" from="CanvasLayer/HBoxContainer/pintar" to="." method="_on_pintar_pressed"]
+[connection signal="pressed" from="CanvasLayer/HBoxContainer/borrar" to="." method="_on_borrar_pressed"]
+[connection signal="pressed" from="CanvasLayer/HBoxContainer/no_hacer_nada" to="." method="_on_no_hacer_nada_pressed"]
+[connection signal="pressed" from="CanvasLayer/HBoxContainer/+jugador" to="." method="_on_jugador_pressed"]
+[connection signal="pressed" from="CanvasLayer/HBoxContainer/color" to="." method="_on_color_pressed"]
+[connection signal="pressed" from="CanvasLayer/HBoxContainer/guardar" to="." method="_on_guardar_pressed"]
+[connection signal="pressed" from="CanvasLayer/HBoxContainer/cargar" to="." method="_on_cargar_pressed"]
+[connection signal="pressed" from="CanvasLayer/HBoxContainer/menu" to="." method="_on_menu_pressed"]
+[connection signal="file_selected" from="CanvasLayer/HBoxContainer/FileDialog" to="." method="_on_file_dialog_file_selected"]
